@@ -2,8 +2,16 @@ API Ile kargo guncellemeleri icin gerekli sirketlerin listesini https://github.c
 
 Post yaparken gonderdiginiz shipment_company asagidaki kisatmalar gibi olmalidir 
 
-Trendyol Express => tex
-HepsiJET => hepsijet
+| Kısa Kodu| Kargo Adı      |
+|----------|:-------------:|
+| tex |  Trendyol Express |
+|hepsijet| HepsiJet|
+|hepsijet| HepsiJet|
+|hepsijet| HepsiJet|
+|hepsijet| HepsiJet|
+|hepsijet| HepsiJet|
+ 
+ 
 PTT Kargo => ptt
 Aras Kargo => aras
 Yurtiçi Kargo => yurtici
