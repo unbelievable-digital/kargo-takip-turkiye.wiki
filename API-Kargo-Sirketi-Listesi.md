@@ -2,30 +2,29 @@ API Ile kargo guncellemeleri icin gerekli sirketlerin listesini https://github.c
 
 Post yaparken gonderdiginiz shipment_company asagidaki kisatmalar gibi olmalidir 
 
+Büyük küçük harf uyumuna dikkat edelim. 
+
+
 | Kısa Kodu| Kargo Adı      |
 |----------|:-------------:|
 | tex |  Trendyol Express |
 |hepsijet| HepsiJet|
-|hepsijet| HepsiJet|
-|hepsijet| HepsiJet|
-|hepsijet| HepsiJet|
-|hepsijet| HepsiJet|
+|ptt| PTT Kargo|
+|aras| Aras Kargo|
+|yurtici| Yurtiçi Kargo|
+|mng| MNG Kargo|
+|horoz| Horoz Lojistik |
+|ups| UPS Kargo|
+|surat| Sürat Kargo|
+|fedex| Fedex Kargo|
+|dhl| DHL Kargo|
+|tnt| TNT Kargo|
+|filo| Filo Kargo|
+|foodman| FoodMan Kargo|
+|iyi| Iyi Kargo|
+|postman| Post Man Kargo|
+|Sendeo| Sendo Kargo|
+
  
- 
-PTT Kargo => ptt
-Aras Kargo => aras
-Yurtiçi Kargo => yurtici
-MNG Kargo => mng
-Horoz Lojistik => horos
-UPS Kargo => ups
-Sürat Kargo => surat
-Fedex Kargo => fedex
-DHL Kargo => dhl
-TNT Kargo => tnt
-Filo Kargo => filo
-FoodMan Kargo => foodman
-Iyi Kargo => iyi
-Post Man Kargo => postman
-Sendo Kargo =>Sendeo
 
  
