@@ -2,6 +2,10 @@ Geliştirğimiz bu özelliği kullanmak için WooCommerce panelinden oluşturdu�
 
 WooCommerce tarafında oluşturduğunuz **consumer_key** ve **consumer_secret** ile [Basic access authentication](https://en.wikipedia.org/wiki/Basic_access_authentication) methodu ile login olarak post isleminizi yapabilirsiniz. 
 
+Post yapılacak API WC endpoint adresi
+
+**/wp-json/wc/v3/kargo_takip**
+
 
 Post işlemi sırasında gerekli olan parametreler form-data şeklinde gönderilmelidir.
 
