@@ -16,6 +16,13 @@ Post işlemi sırasında gerekli olan parametreler form-data şeklinde gönderil
 | tracking_code |  Kargo Takip Kodu | EVET |
 
 
+Örnek cURL işlemi
+
+`curl --location --request POST 'https://domain.com/wp-json/wc/v3/kargo_takip' \`
+`--header 'Authorization: Basic Y2tfNjY0ZmI0MDUzYTJiNmRlZmY0ZjRmNmZmYzZkNzZmZDBmMDJjMjI4YTpjc185N2JmMmM3YTQ0NGJmYzEzYTU2ZmIzN2E5YjgzNzllZmJiZTVjMDAw' \`
+`--form 'order_id="73"' \`
+`--form 'shipment_company="aras"' \`
+`--form 'tracking_code="123"'`
 
 
 Referans https://woocommerce.github.io/woocommerce-rest-api-docs/#authentication-over-https 
